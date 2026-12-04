@@ -1,0 +1,16 @@
+# Erin Brown Portfolio
+
+The deployable website is in `dist/`. Serve that folder at the root of an HTTPS static host. This site uses plain HTML, CSS and JavaScript and has no package installation or compilation step for routine edits.
+
+## Update content
+
+- Edit `dist/content.js` for project descriptions, categories, impact figures, reporting periods, gallery captions, education and contact information.
+- Place web-ready project files in `dist/media/<project>/`. Add image records with a URL and descriptive alt text to `photos`. Use original proportions. For video, use H.264/AAC MP4 with a poster and fast-start metadata.
+- Add invitation records to `collateral` with `src`, `alt`, `title`, `objective`, `audience` and `contribution`. The lightbox uses the same file and preserves its proportions.
+- For a new case study or an SEO title change, edit its project record and run `node work/generate-pages.cjs` from this directory. This updates page shells and the sitemap. The source origin in the generator should match the production host.
+- Place a public-safe résumé PDF in `dist/media/resume/`. Set `profile.resume` to its URL and populate `career` and `technicalSkills` from the résumé. Set the headshot, professional email and verified LinkedIn URL in the same profile.
+- Set `profile.formEndpoint` to an approved HTTPS form service that accepts cross-origin multipart POSTs. Test a real message before sharing the site. If solely an email is configured, the form opens an email draft.
+- To add an approved deck download, place the public-safe PDF in `dist/media/concept/` and set `profile.approvedDeckPdf`. For new decks, export original slides to high-resolution web images and add their URLs and slide titles to the viewer data. Keep projected objectives visibly labeled.
+- Publish the updated static folder after editing. The current preview uses owner-only access. Set the intended audience when ready for recruiters.
+
+See [Asset inventory](ASSET-INVENTORY.md) for the source-to-page mapping and launch follow-ups.
